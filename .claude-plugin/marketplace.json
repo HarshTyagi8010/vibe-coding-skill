@@ -1,0 +1,13 @@
+{
+  "name": "sdlc-crew",
+  "owner": {
+    "name": "Harsh Tyagi"
+  },
+  "plugins": [
+    {
+      "name": "sdlc-crew",
+      "source": "./",
+      "description": "Multi-agent SDLC team: discovery, risk review, design, build, test, deploy and launch, with approval gates."
+    }
+  ]
+}

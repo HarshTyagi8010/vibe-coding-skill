@@ -1,0 +1,9 @@
+{
+  "name": "sdlc-crew",
+  "version": "0.1.0",
+  "description": "Multi-agent SDLC team: discovery, risk review, design, build, test, deploy and launch, with approval gates.",
+  "author": {
+    "name": "Harsh Tyagi"
+  },
+  "license": "MIT"
+}
